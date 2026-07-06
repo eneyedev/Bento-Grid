@@ -1,0 +1,47 @@
+# Bento Grid Solution
+
+## Overview
+
+This is my solution to the Bento Grid challenge on Frontend Mentor. The goal was to recreate a responsive marketing page using CSS Grid and Flexbox while matching the provided design as closely as possible.
+
+## Features
+
+- Responsive design
+- CSS Grid layout
+- Flexbox for card layouts
+- Semantic HTML5
+- Reusable CSS
+- Mobile-first approach
+
+## Built With
+
+- HTML5
+- CSS3
+- CSS Grid
+- Flexbox
+
+## What I Learned
+
+- CSS Grid and `grid-template-areas`
+- Responsive design with media queries
+- Combining Grid and Flexbox
+- Writing cleaner, reusable CSS
+
+## Challenges
+
+The biggest challenge was recreating the Bento Grid layout while keeping it responsive and closely matching the provided design.
+
+## Future Improvements
+
+- Improve accessibility
+- Refactor CSS
+- Add animations
+
+## Links
+
+- Solution URL:
+- Live Site URL:
+
+## Acknowledgements
+
+Thanks to Frontend Mentor for the challenge.
